@@ -1,11 +1,11 @@
 # My AI Portfolio
 
-- **Name:** ⟦YOUR NAME⟧
-- **Course / Batch:** ⟦COURSE / BATCH⟧
-- **GitHub username:** ⟦USERNAME⟧
+- **Name:** Akhilan R B
+- **Course / Batch:** BE CSE / 2024
+- **GitHub username:** lunaframe
 
 ## Skills learned
-⟦Edit to match what you actually learned, for example:⟧
+
 - Prompt engineering: rewriting weak prompts and measuring the difference
 - Using AI to write code, then finding and fixing its bugs
 - Building an AI-assisted app with Streamlit, Pandas and the Groq API
