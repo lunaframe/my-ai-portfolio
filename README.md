@@ -22,4 +22,4 @@
 | [4-ai-mini-project/](4-ai-mini-project/) | **Student Performance Insight Assistant** (Streamlit + Pandas + Groq) |
 | [5-reflection.md](5-reflection.md) | What AI did well, where it failed, what I learned |
 
-**Mini-project live app:** ⟦PASTE STREAMLIT LINK⟧
+**Mini-project live app:** https://ykrbigu7hpa6ywhuekduby.streamlit.app/
