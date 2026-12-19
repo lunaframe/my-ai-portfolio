@@ -1,0 +1,49 @@
+{
+  "student": "Divya Raman",
+  "prompt_version": "v1",
+  "model": "openai/gpt-oss-120b",
+  "attempt_statuses": [
+    "ok"
+  ],
+  "verified": true,
+  "negative_label_sentences": [],
+  "explanation": "Divya has an overall average of 74.4 and maintains strong attendance of 92.8 percent. In Maths she scored 69.0 total, which is 2.4 above the class average, with attendance 95.3 percent. In Physics she achieved 76.0 total, 11.8 above the class average, with attendance 93.3 percent. Chemistry shows a total of 66.0, which is -1.2 below the class average, with attendance 93.2 percent. English and Computer Science are also above class averages, with attendance 92.9 and 89.2 respectively, and there are no identified areas to strengthen.",
+  "plan": [
+    {
+      "week": 1,
+      "focus_subject": "Maths",
+      "tasks": [
+        "review core concepts in Maths",
+        "solve extension problems in Maths",
+        "explore real‑world applications of Maths"
+      ]
+    },
+    {
+      "week": 2,
+      "focus_subject": "Physics",
+      "tasks": [
+        "work through guided practice sets in Physics",
+        "discuss problem‑solving strategies for Physics",
+        "conduct a mini simulation related to Physics"
+      ]
+    },
+    {
+      "week": 3,
+      "focus_subject": "Chemistry",
+      "tasks": [
+        "tackle advanced problems in Chemistry",
+        "design a short lab report project in Chemistry",
+        "compare concepts with class‑average insights"
+      ]
+    },
+    {
+      "week": 4,
+      "focus_subject": "English",
+      "tasks": [
+        "review key literature themes in English",
+        "write an essay draft in English",
+        "take a full mock test covering all subjects"
+      ]
+    }
+  ]
+}

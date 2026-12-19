@@ -1,0 +1,47 @@
+{
+  "student": "Meera Nair",
+  "prompt_version": "v2",
+  "model": "openai/gpt-oss-120b",
+  "attempt_statuses": [
+    "unverified_numbers",
+    "ok"
+  ],
+  "verified": true,
+  "negative_label_sentences": [],
+  "explanation": "Meera Nair has an overall average of 75.2, well above the pass mark of 50. Her overall attendance is 96, and each subject attendance is high (95.2, 92.8, 99.8, 95.9, 96.1). All subjects are on track, with total marks from 68 in Physics to 80 in English and Computer Science, each exceeding the class average by at least 3.8 points (differences 8.4, 3.8, 5.8, 10.1, 8.9).",
+  "plan": [
+    {
+      "week": 1,
+      "focus_subject": "Maths",
+      "tasks": [
+        "Review algebraic expressions (31 minutes)",
+        "Practice solving linear equations (40 minutes)"
+      ]
+    },
+    {
+      "week": 2,
+      "focus_subject": "Physics",
+      "tasks": [
+        "Work through Newton's laws of motion problems (31 minutes)",
+        "Explore energy conservation concepts with guided examples (40 minutes)"
+      ]
+    },
+    {
+      "week": 3,
+      "focus_subject": "Chemistry",
+      "tasks": [
+        "Investigate reaction stoichiometry through extended problems (31 minutes)",
+        "Design a small experiment on acid‑base titration and write a brief report (40 minutes)"
+      ]
+    },
+    {
+      "week": 4,
+      "focus_subject": "English",
+      "tasks": [
+        "Revise essay structure and style with timed writing (31 minutes)",
+        "Review key concepts in Computer Science (40 minutes)",
+        "Take a full mock test covering all subjects (60 minutes)"
+      ]
+    }
+  ]
+}

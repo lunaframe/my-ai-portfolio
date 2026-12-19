@@ -1,0 +1,45 @@
+{
+  "student": "Anitha Selvam",
+  "prompt_version": "v2",
+  "model": "openai/gpt-oss-120b",
+  "attempt_statuses": [
+    "ok"
+  ],
+  "verified": true,
+  "negative_label_sentences": [],
+  "explanation": "Anitha is maintaining a solid overall average of 72.2 and strong attendance of 92.2 percent. All subjects are on track, with the lowest total mark of 69 in Maths still above the pass mark of 50 and 2.4 points above the class average. English is the only subject slightly below its class average by -0.9 points, while other subjects exceed their averages by several points. The consistent attendance across subjects, ranging from 90.7 to 93.7 percent, supports continued progress. The plan builds on this foundation with enrichment and revision.",
+  "plan": [
+    {
+      "week": 1,
+      "focus_subject": "Maths",
+      "tasks": [
+        "Review linear equations and graphing (30 minutes)",
+        "Practice factoring quadratic expressions (30 minutes)"
+      ]
+    },
+    {
+      "week": 2,
+      "focus_subject": "Physics",
+      "tasks": [
+        "Solve projectile motion problems with varying angles (40 minutes)",
+        "Complete guided worksheet on basic electric circuits (40 minutes)"
+      ]
+    },
+    {
+      "week": 3,
+      "focus_subject": "Chemistry",
+      "tasks": [
+        "Work through advanced stoichiometry problems (50 minutes)",
+        "Design and outline a simple experiment on reaction rates (50 minutes)"
+      ]
+    },
+    {
+      "week": 4,
+      "focus_subject": "Computer Science",
+      "tasks": [
+        "Revise key algorithms and data structure concepts (30 minutes)",
+        "Take a full mock test covering the semester syllabus (60 minutes)"
+      ]
+    }
+  ]
+}

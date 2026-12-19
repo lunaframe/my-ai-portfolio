@@ -1,0 +1,45 @@
+{
+  "student": "Arjun Krishnan",
+  "prompt_version": "v2",
+  "model": "openai/gpt-oss-120b",
+  "attempt_statuses": [
+    "ok"
+  ],
+  "verified": true,
+  "negative_label_sentences": [],
+  "explanation": "Arjun has an overall average of 67.0 and an average attendance of 86.4 percent. His Maths total of 67.0 is 0.4 above the class average with attendance of 85.7 percent, while Chemistry at 65.0 is 2.2 below the class average and attendance of 89.9 percent. English scores 69.0, 0.9 below the class average, attendance 85.3 percent, and Computer Science scores 67.0, 4.1 below the class average, attendance 84.6 percent. No areas to strengthen are identified, so the plan emphasizes enrichment and consistent practice.",
+  "plan": [
+    {
+      "week": 1,
+      "focus_subject": "Maths",
+      "tasks": [
+        "Review algebraic expressions – 28 minutes",
+        "Explore basic geometry concepts – 30 minutes"
+      ]
+    },
+    {
+      "week": 2,
+      "focus_subject": "Chemistry",
+      "tasks": [
+        "Study chemical bonding fundamentals – 26 minutes",
+        "Practice stoichiometry problems – 39 minutes"
+      ]
+    },
+    {
+      "week": 3,
+      "focus_subject": "Computer Science",
+      "tasks": [
+        "Implement a simple sorting algorithm in Python – 42 minutes",
+        "Design a basic webpage using HTML/CSS – 40 minutes"
+      ]
+    },
+    {
+      "week": 4,
+      "focus_subject": "English",
+      "tasks": [
+        "Revise essay structure and coherence – 30 minutes",
+        "Take a full reading comprehension mock test – 50 minutes"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+student_id,name,subject,internal_marks,external_marks,attendance_pct
+S001,Aarav Menon,Maths,34,52,95.7
+S001,Aarav Menon,Physics,37,55,92.3
+S001,Aarav Menon,Chemistry,35,54,95.5
+S001,Aarav Menon,English,34,50,98.9
+S001,Aarav Menon,Computer Science,38,56,94.2
+S002,Divya Raman,Maths,28,41,95.3
+S002,Divya Raman,Physics,30,46,93.3
+S002,Divya Raman,Chemistry,26,40,93.2
+S002,Divya Raman,English,33,49,92.9
+S002,Divya Raman,Computer Science,32,47,89.2
+S003,Karthik Subramanian,Maths,16,27,64.5
+S003,Karthik Subramanian,Physics,20,33,73.2
+S003,Karthik Subramanian,Chemistry,24,41,73.1
+S003,Karthik Subramanian,English,25,38,70.3
+S003,Karthik Subramanian,Computer Science,27,37,72.6
+S004,Meera Nair,Maths,31,44,95.2
+S004,Meera Nair,Physics,27,41,92.8
+S004,Meera Nair,Chemistry,29,44,99.8
+S004,Meera Nair,English,31,49,95.9
+S004,Meera Nair,Computer Science,32,48,96.1
+S005,Rohan Iyer,Maths,29,43,58.4
+S005,Rohan Iyer,Physics,16,21,58.4
+S005,Rohan Iyer,Chemistry,19,27,61.2
+S005,Rohan Iyer,English,28,40,67.8
+S005,Rohan Iyer,Computer Science,28,44,60.6
+S006,Sneha Pillai,Maths,27,37,86.6
+S006,Sneha Pillai,Physics,26,38,86.2
+S006,Sneha Pillai,Chemistry,25,44,85.3
+S006,Sneha Pillai,English,29,42,91.0
+S006,Sneha Pillai,Computer Science,27,41,88.4
+S007,Arjun Krishnan,Maths,28,39,85.7
+S007,Arjun Krishnan,Physics,26,,86.0
+S007,Arjun Krishnan,Chemistry,26,39,89.9
+S007,Arjun Krishnan,English,30,39,85.3
+S007,Arjun Krishnan,Computer Science,25,42,84.6
+S008,Lakshmi Venkat,Maths,34,50,96.7
+S008,Lakshmi Venkat,Physics,30,42,96.4
+S008,Lakshmi Venkat,Chemistry,29,46,95.0
+S008,Lakshmi Venkat,English,34,54,93.9
+S008,Lakshmi Venkat,Computer Science,34,51,94.1
+S009,Vikram Sethu,Maths,23,37,58.5
+S009,Vikram Sethu,Physics,23,32,58.0
+S009,Vikram Sethu,Chemistry,27,41,61.4
+S009,Vikram Sethu,English,15,22,58.8
+S009,Vikram Sethu,Computer Science,19,33,60.5
+S010,Nisha Balan,Maths,26,35,81.8
+S010,Nisha Balan,Physics,22,34,76.9
+S010,Nisha Balan,Chemistry,25,37,85.1
+S010,Nisha Balan,English,26,38,76.1
+S010,Nisha Balan,Computer Science,23,34,82.1
+S011,Pranav Kumar,Maths,19,30,63.2
+S011,Pranav Kumar,Physics,25,36,67.2
+S011,Pranav Kumar,Chemistry,24,32,66.2
+S011,Pranav Kumar,English,27,37,67.5
+S011,Pranav Kumar,Computer Science,25,32,66.6
+S012,Anitha Selvam,Maths,28,41,93.7
+S012,Anitha Selvam,Physics,30,42,93.0
+S012,Anitha Selvam,Chemistry,27,46,90.7
+S012,Anitha Selvam,English,27,42,92.2
+S012,Anitha Selvam,Computer Science,30,48,91.3

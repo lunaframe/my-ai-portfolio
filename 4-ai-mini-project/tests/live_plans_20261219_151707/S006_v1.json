@@ -1,0 +1,49 @@
+{
+  "student": "Sneha Pillai",
+  "prompt_version": "v1",
+  "model": "openai/gpt-oss-120b",
+  "attempt_statuses": [
+    "ok"
+  ],
+  "verified": true,
+  "negative_label_sentences": [],
+  "explanation": "Sneha Pillai has an overall average of 67.2 and maintains an attendance of 87.5%. Her attendance in each subject is strong, ranging from 85.3% in Chemistry to 91.0% in English. While her total marks are solid across subjects, Maths is the lowest scoring subject with 64.0 total marks, which is -2.6 points below the class average. Other subjects are at or above class averages, such as Chemistry at 69.0 total marks, 1.8 points above the class average. With no identified areas to strengthen, the plan focuses on enrichment and consistent practice.",
+  "plan": [
+    {
+      "week": 1,
+      "focus_subject": "Maths",
+      "tasks": [
+        "Review key foundational concepts in algebra and geometry",
+        "Complete a set of enrichment problems that extend classroom examples",
+        "Reflect on problem-solving strategies in a learning journal"
+      ]
+    },
+    {
+      "week": 2,
+      "focus_subject": "Physics",
+      "tasks": [
+        "Explore guided practice with conceptual questions on mechanics",
+        "Work through intermediate-level problems that integrate formulas",
+        "Discuss real-world applications in a brief group chat"
+      ]
+    },
+    {
+      "week": 3,
+      "focus_subject": "Chemistry",
+      "tasks": [
+        "Tackle challenging application problems involving chemical reactions",
+        "Design a small experiment or simulation to illustrate a concept",
+        "Solve higher-order extension questions"
+      ]
+    },
+    {
+      "week": 4,
+      "focus_subject": "English",
+      "tasks": [
+        "Revise major literary themes and language skills",
+        "Complete a comprehensive mock test covering all English components",
+        "Review mock test answers and set goals for next term"
+      ]
+    }
+  ]
+}

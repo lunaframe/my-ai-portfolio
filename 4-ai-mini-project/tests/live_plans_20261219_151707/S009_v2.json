@@ -1,0 +1,50 @@
+{
+  "student": "Vikram Sethu",
+  "prompt_version": "v2",
+  "model": "openai/gpt-oss-120b",
+  "attempt_statuses": [
+    "unverified_numbers",
+    "ok"
+  ],
+  "verified": true,
+  "negative_label_sentences": [],
+  "explanation": "Vikram currently has an overall average of 54.4 and an average attendance of 59.4 percent. In English the total marks are 37.0, which is 32.9 points below the class average, making it the lowest‑scoring subject. Computer Science total marks are 52.0, also below the class average by 19.1 points. Maths, Physics and Chemistry are on track, with attendance ranging from 58.5 to 61.4 percent.",
+  "plan": [
+    {
+      "week": 1,
+      "focus_subject": "English",
+      "tasks": [
+        "Review basic grammar rules (15 minutes)",
+        "Practice paragraph writing on familiar topics (22 minutes)",
+        "Solve linear equations practice set (27 minutes)"
+      ]
+    },
+    {
+      "week": 2,
+      "focus_subject": "Computer Science",
+      "tasks": [
+        "Revise variables and loops fundamentals (23 minutes)",
+        "Work through guided exercises on simple algorithms (32 minutes)",
+        "Complete physics forces concept questions (19 minutes)"
+      ]
+    },
+    {
+      "week": 3,
+      "focus_subject": "English",
+      "tasks": [
+        "Write a timed essay on a given prompt (40 minutes)",
+        "Analyze and edit sample essays for structure and language (33 minutes)",
+        "Do chemical bonding revision questions (27 minutes)"
+      ]
+    },
+    {
+      "week": 4,
+      "focus_subject": "Computer Science",
+      "tasks": [
+        "Take a full mock programming test covering loops, conditionals, and basic data structures (60 minutes)",
+        "Review key concepts and correct errors from the mock test (23 minutes)",
+        "Quick review quiz covering Maths, Physics, and Chemistry (15 minutes)"
+      ]
+    }
+  ]
+}

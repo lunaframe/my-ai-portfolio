@@ -1,0 +1,49 @@
+{
+  "student": "Pranav Kumar",
+  "prompt_version": "v1",
+  "model": "openai/gpt-oss-120b",
+  "attempt_statuses": [
+    "ok"
+  ],
+  "verified": true,
+  "negative_label_sentences": [],
+  "explanation": "Pranav Kumar has an overall average of 57.4 and an average attendance of 66.1 percent. Attendance in Maths is 63.2 percent while Physics and English are above 67 percent. Maths total marks are 49.0, which is 17.6 points below the class average, indicating a key area to strengthen. Chemistry total marks are 56.0 (11.2 below class average) and Computer Science total marks are 57.0 (14.1 below class average). Physics and English are marked as on track, showing solid performance in those subjects.",
+  "plan": [
+    {
+      "week": 1,
+      "focus_subject": "Maths",
+      "tasks": [
+        "Review core concepts in algebra and geometry using class notes",
+        "Solve targeted practice problems covering topics where internal marks were low",
+        "Create a summary sheet of key formulas"
+      ]
+    },
+    {
+      "week": 2,
+      "focus_subject": "Chemistry",
+      "tasks": [
+        "Revisit fundamental chemistry reactions and equations",
+        "Complete a worksheet on stoichiometry",
+        "Discuss difficult topics with a peer or teacher"
+      ]
+    },
+    {
+      "week": 3,
+      "focus_subject": "Computer Science",
+      "tasks": [
+        "Work through programming exercises focusing on algorithmic thinking",
+        "Debug sample code to strengthen problem‑solving skills",
+        "Apply concepts in a small project or case study"
+      ]
+    },
+    {
+      "week": 4,
+      "focus_subject": "English",
+      "tasks": [
+        "Revise key concepts from all subjects using summary sheets",
+        "Take a full mock test covering Maths, Chemistry, and Computer Science",
+        "Review mock test answers and identify remaining gaps"
+      ]
+    }
+  ]
+}

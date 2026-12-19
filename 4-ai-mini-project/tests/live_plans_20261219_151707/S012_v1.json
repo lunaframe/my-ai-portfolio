@@ -1,0 +1,49 @@
+{
+  "student": "Anitha Selvam",
+  "prompt_version": "v1",
+  "model": "openai/gpt-oss-120b",
+  "attempt_statuses": [
+    "ok"
+  ],
+  "verified": true,
+  "negative_label_sentences": [],
+  "explanation": "Anitha Selvam currently holds an overall average of 72.2 and maintains a strong overall attendance of 92.2 percent. In each subject she is on track, with total marks ranging from 69.0 in Maths to 78.0 in Computer Science, and attendance percentages from 90.7 to 93.7. The lowest total mark is 69.0 in Maths, which is still 2.4 points above the class average, showing solid performance across the board. With no identified areas to strengthen, the plan focuses on enrichment, deeper exploration, and consistent practice.",
+  "plan": [
+    {
+      "week": 1,
+      "focus_subject": "Maths",
+      "tasks": [
+        "Review the concepts that contributed to the total marks 69.0 in Maths",
+        "Work on enrichment problems related to internal assessment topics",
+        "Participate in a short collaborative problem‑solving session"
+      ]
+    },
+    {
+      "week": 2,
+      "focus_subject": "Physics",
+      "tasks": [
+        "Explore real‑world applications of the physics principles behind the total marks 72.0",
+        "Complete a mini‑project modeling a simple experiment",
+        "Discuss problem‑solving strategies with a peer"
+      ]
+    },
+    {
+      "week": 3,
+      "focus_subject": "Chemistry",
+      "tasks": [
+        "Tackle advanced extension questions linked to the total marks 73.0",
+        "Design a brief investigation related to recent chemistry topics",
+        "Reflect on problem‑solving approaches used in the recent test"
+      ]
+    },
+    {
+      "week": 4,
+      "focus_subject": "English",
+      "tasks": [
+        "Revise key language skills that contributed to the total marks 69.0",
+        "Write a short analytical essay incorporating feedback from previous work",
+        "Take a full mock test covering all subjects to gauge readiness"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "student": "Aarav Menon",
+  "prompt_version": "v1",
+  "model": "openai/gpt-oss-120b",
+  "attempt_statuses": [
+    "ok"
+  ],
+  "verified": true,
+  "negative_label_sentences": [],
+  "explanation": "Aarav Menon has an overall average of 89.0 and maintains strong attendance at 95.3 percent. Each subject shows performance well above the class average, with differences ranging from 14.1 to 27.8 points. The lowest total marks are in English at 84.0, still comfortably above the pass mark. Attendance in all subjects exceeds 92 percent, indicating consistent engagement. With no identified areas to strengthen, the plan emphasizes enrichment and sustained excellence.",
+  "plan": [
+    {
+      "week": 1,
+      "focus_subject": "Maths",
+      "tasks": [
+        "Review foundational concepts in algebra and geometry",
+        "Solve extension problems that connect maths to real‑world scenarios",
+        "Explore a short maths enrichment video or article"
+      ]
+    },
+    {
+      "week": 2,
+      "focus_subject": "Physics",
+      "tasks": [
+        "Complete guided practice worksheets on mechanics",
+        "Conduct a mini experiment to observe motion principles",
+        "Discuss and summarize key physics concepts in a brief report"
+      ]
+    },
+    {
+      "week": 3,
+      "focus_subject": "Chemistry",
+      "tasks": [
+        "Tackle advanced problem sets on chemical reactions",
+        "Design a simple lab report documenting an experiment",
+        "Integrate chemistry concepts with everyday examples"
+      ]
+    },
+    {
+      "week": 4,
+      "focus_subject": "Computer Science",
+      "tasks": [
+        "Revise core programming concepts across all subjects",
+        "Write a short project code that incorporates math and physics logic",
+        "Take a full mock test covering the five subjects to consolidate learning"
+      ]
+    }
+  ]
+}

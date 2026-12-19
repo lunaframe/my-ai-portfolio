@@ -1,0 +1,49 @@
+{
+  "student": "Rohan Iyer",
+  "prompt_version": "v1",
+  "model": "openai/gpt-oss-120b",
+  "attempt_statuses": [
+    "ok"
+  ],
+  "verified": true,
+  "negative_label_sentences": [],
+  "explanation": "Rohan's overall average is 59.0 and his overall attendance is 61.3 percent. In Physics he scored 37.0 total marks, which is -27.2 points below the class average, and his attendance there is 58.4 percent. Chemistry shows a total of 46.0 marks, which is -21.2 points below the class average, with attendance 61.2 percent. Maths, English and Computer Science are on track, with Maths total 72.0 and a difference of 5.4, English total 68.0 and a difference of -1.9, and Computer Science total 72.0 and a difference of 0.9. The plan focuses first on the lowest‑scoring subject and then builds practice and revision.",
+  "plan": [
+    {
+      "week": 1,
+      "focus_subject": "Physics",
+      "tasks": [
+        "Review core physics concepts covered in class",
+        "Complete a set of guided practice problems on kinematics",
+        "Summarize key formulas in a personal notebook"
+      ]
+    },
+    {
+      "week": 2,
+      "focus_subject": "Chemistry",
+      "tasks": [
+        "Revisit fundamental chemistry topics such as stoichiometry",
+        "Work through step‑by‑step practice questions on chemical equations",
+        "Create flashcards for important reactions"
+      ]
+    },
+    {
+      "week": 3,
+      "focus_subject": "Maths",
+      "tasks": [
+        "Solve mixed‑difficulty problem sets that combine algebra and geometry",
+        "Apply learned strategies to challenging word problems",
+        "Check solutions against answer keys and note any errors"
+      ]
+    },
+    {
+      "week": 4,
+      "focus_subject": "English",
+      "tasks": [
+        "Review reading comprehension techniques and essay structure",
+        "Take a full‑length mock test covering all subjects",
+        "Reflect on mock results and set goals for next term"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "student": "Nisha Balan",
+  "prompt_version": "v1",
+  "model": "openai/gpt-oss-120b",
+  "attempt_statuses": [
+    "ok"
+  ],
+  "verified": true,
+  "negative_label_sentences": [],
+  "explanation": "Nisha has an overall average of 60.0 and attends classes at 80.4 percent. In Physics she scored 56.0 total marks, which is -8.2 points below the class average, and her attendance there is 76.9 percent. In Computer Science she scored 57.0 total marks, which is -14.1 points below the class average, with attendance of 82.1 percent, and this subject is marked as an area to strengthen. Her other subjects are on track with attendance ranging from 76.1 to 85.1 percent.",
+  "plan": [
+    {
+      "week": 1,
+      "focus_subject": "Computer Science",
+      "tasks": [
+        "Review fundamental programming concepts such as variables and data types",
+        "Work through guided examples on basic algorithms",
+        "Complete short coding exercises to reinforce syntax"
+      ]
+    },
+    {
+      "week": 2,
+      "focus_subject": "Physics",
+      "tasks": [
+        "Summarize key physics formulas covered in class",
+        "Solve step‑by‑step practice problems on mechanics",
+        "Discuss problem‑solving strategies with a peer or teacher"
+      ]
+    },
+    {
+      "week": 3,
+      "focus_subject": "Computer Science",
+      "tasks": [
+        "Tackle intermediate programming challenges involving loops and conditionals",
+        "Apply concepts to a small project like a calculator",
+        "Analyze errors and debug code independently"
+      ]
+    },
+    {
+      "week": 4,
+      "focus_subject": "English",
+      "tasks": [
+        "Review grammar rules and essay structure",
+        "Practice writing timed short essays",
+        "Take a full mock test covering all subjects to simulate exam conditions"
+      ]
+    }
+  ]
+}

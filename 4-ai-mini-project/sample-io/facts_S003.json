@@ -1,0 +1,72 @@
+{
+  "student_name": "Karthik Subramanian",
+  "has_valid_marks": true,
+  "overall_average": 57.6,
+  "average_attendance_pct": 70.7,
+  "subjects": [
+    {
+      "subject": "Maths",
+      "internal_marks": 16.0,
+      "external_marks": 27.0,
+      "total_marks": 43.0,
+      "class_average": 66.6,
+      "difference_from_class_average": -23.6,
+      "attendance_pct": 64.5,
+      "status": "area_to_strengthen"
+    },
+    {
+      "subject": "Physics",
+      "internal_marks": 20.0,
+      "external_marks": 33.0,
+      "total_marks": 53.0,
+      "class_average": 64.2,
+      "difference_from_class_average": -11.2,
+      "attendance_pct": 73.2,
+      "status": "area_to_strengthen"
+    },
+    {
+      "subject": "Chemistry",
+      "internal_marks": 24.0,
+      "external_marks": 41.0,
+      "total_marks": 65.0,
+      "class_average": 67.2,
+      "difference_from_class_average": -2.2,
+      "attendance_pct": 73.1,
+      "status": "on_track"
+    },
+    {
+      "subject": "English",
+      "internal_marks": 25.0,
+      "external_marks": 38.0,
+      "total_marks": 63.0,
+      "class_average": 69.9,
+      "difference_from_class_average": -6.9,
+      "attendance_pct": 70.3,
+      "status": "on_track"
+    },
+    {
+      "subject": "Computer Science",
+      "internal_marks": 27.0,
+      "external_marks": 37.0,
+      "total_marks": 64.0,
+      "class_average": 71.1,
+      "difference_from_class_average": -7.1,
+      "attendance_pct": 72.6,
+      "status": "on_track"
+    }
+  ],
+  "lowest_scoring_subject": "Maths",
+  "areas_to_strengthen": [
+    "Maths",
+    "Physics"
+  ],
+  "no_areas_to_strengthen": false,
+  "marks_not_available": [],
+  "grading_rules": {
+    "max_internal_marks": 40,
+    "max_external_marks": 60,
+    "max_total_marks": 100,
+    "pass_mark": 50,
+    "flag_gap_below_class_average": 10
+  }
+}

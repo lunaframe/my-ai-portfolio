@@ -1,0 +1,49 @@
+{
+  "student": "Lakshmi Venkat",
+  "prompt_version": "v1",
+  "model": "openai/gpt-oss-120b",
+  "attempt_statuses": [
+    "ok"
+  ],
+  "verified": true,
+  "negative_label_sentences": [],
+  "explanation": "The student has an overall average of 80.8 and maintains a strong attendance record of 95.2%. All subjects are on track, with total marks of 84.0 in Maths, 72.0 in Physics, 75.0 in Chemistry, 88.0 in English and 85.0 in Computer Science. Each subject’s attendance is above 93.9%, and the differences from class averages are positive, ranging from 7.8 to 18.1, showing performance well above peers. With no identified areas to strengthen, the plan emphasizes enrichment, deeper exploration, and consistent practice.",
+  "plan": [
+    {
+      "week": 1,
+      "focus_subject": "Maths",
+      "tasks": [
+        "review key concepts and theorems",
+        "solve enrichment problems that extend standard curriculum",
+        "participate in a collaborative problem‑solving session"
+      ]
+    },
+    {
+      "week": 2,
+      "focus_subject": "Physics",
+      "tasks": [
+        "work through guided practice sets covering core topics",
+        "explore real‑world applications through mini‑experiments",
+        "discuss problem‑solving strategies with peers"
+      ]
+    },
+    {
+      "week": 3,
+      "focus_subject": "Chemistry",
+      "tasks": [
+        "tackle advanced application problems",
+        "complete a small project investigating a chemical reaction",
+        "challenge yourself with higher‑order questions"
+      ]
+    },
+    {
+      "week": 4,
+      "focus_subject": "English",
+      "tasks": [
+        "review literature notes and key writing techniques",
+        "revise vocabulary and grammar through creative exercises",
+        "take a full mock test covering all English components"
+      ]
+    }
+  ]
+}

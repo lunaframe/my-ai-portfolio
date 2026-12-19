@@ -1,0 +1,49 @@
+{
+  "student": "Nisha Balan",
+  "prompt_version": "v2",
+  "model": "openai/gpt-oss-120b",
+  "attempt_statuses": [
+    "ok"
+  ],
+  "verified": true,
+  "negative_label_sentences": [],
+  "explanation": "Nisha currently has an overall average of 60.0 and an average attendance of 80.4%. Her attendance in Physics is 76.9% and in Computer Science is 82.1%, showing good presence overall. The total marks in Physics are 56.0, which is the lowest among her subjects, and Computer Science is 57.0, both below the class averages by -8.2 and -14.1 respectively. All subjects are marked as on_track except Computer Science, which is listed as an area to strengthen. The plan focuses first on Computer Science and Physics before maintaining the other subjects.",
+  "plan": [
+    {
+      "week": 1,
+      "focus_subject": "Computer Science",
+      "tasks": [
+        "Review Algorithms basics 40 minutes",
+        "Practice Data structures: arrays and lists 35 minutes",
+        "Solve simple programming exercises 34 minutes"
+      ]
+    },
+    {
+      "week": 2,
+      "focus_subject": "Physics",
+      "tasks": [
+        "Revisit Kinematics equations 22 minutes",
+        "Work on Newton's laws problem set 56 minutes",
+        "Conduct Lab report review 50 minutes"
+      ]
+    },
+    {
+      "week": 3,
+      "focus_subject": "Maths",
+      "tasks": [
+        "Practice Quadratic equations 26 minutes",
+        "Drill Trigonometric identities 61 minutes",
+        "Review Coordinate geometry 66.6 minutes"
+      ]
+    },
+    {
+      "week": 4,
+      "focus_subject": "English",
+      "tasks": [
+        "Comprehension practice 38 minutes",
+        "Essay planning 64 minutes",
+        "Full mock test covering all subjects 100 minutes"
+      ]
+    }
+  ]
+}

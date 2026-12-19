@@ -1,0 +1,49 @@
+{
+  "student": "Lakshmi Venkat",
+  "prompt_version": "v2",
+  "model": "openai/gpt-oss-120b",
+  "attempt_statuses": [
+    "ok"
+  ],
+  "verified": true,
+  "negative_label_sentences": [],
+  "explanation": "Lakshmi Venkat currently holds an overall average of 80.8 and maintains strong attendance at 95.2 percent. All five subjects are on track, with total marks exceeding the class average by 17.4 in Maths, 7.8 in Physics, 7.8 in Chemistry, 18.1 in English, and 13.9 in Computer Science. The lowest scoring subject is Physics with a total of 72.0, which still remains above its class average by 7.8. No areas to strengthen have been identified, so the plan focuses on enrichment and consistent practice.",
+  "plan": [
+    {
+      "week": 1,
+      "focus_subject": "Maths",
+      "tasks": [
+        "Algebraic expressions – 34 minutes",
+        "Linear equations – 30 minutes",
+        "Geometry basics – 29 minutes"
+      ]
+    },
+    {
+      "week": 2,
+      "focus_subject": "Physics",
+      "tasks": [
+        "Kinematics – 42 minutes",
+        "Newton's laws – 30 minutes",
+        "Energy concepts – 34 minutes"
+      ]
+    },
+    {
+      "week": 3,
+      "focus_subject": "Chemistry",
+      "tasks": [
+        "Stoichiometry – 46 minutes",
+        "Periodic table trends – 29 minutes",
+        "Chemical bonding – 51 minutes"
+      ]
+    },
+    {
+      "week": 4,
+      "focus_subject": "English",
+      "tasks": [
+        "Literary analysis – 54 minutes",
+        "Advanced essay structure – 34 minutes",
+        "Full mock test covering all subjects – 88 minutes"
+      ]
+    }
+  ]
+}

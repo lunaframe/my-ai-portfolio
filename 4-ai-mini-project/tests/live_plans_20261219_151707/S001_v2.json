@@ -1,0 +1,46 @@
+{
+  "student": "Aarav Menon",
+  "prompt_version": "v2",
+  "model": "openai/gpt-oss-120b",
+  "attempt_statuses": [
+    "ok"
+  ],
+  "verified": true,
+  "negative_label_sentences": [],
+  "explanation": "Aarav Menon has an overall average of 89.0 and maintains an attendance of 95.3 percent. In Maths he scored 86.0 total marks, 19.4 points above the class average, and his attendance is 95.7 percent. Similar strong performance is seen in Physics (92.0 total, 27.8 above class average, attendance 92.3 percent), Chemistry (89.0 total, 21.8 above class average, attendance 95.5 percent), English (84.0 total, 14.1 above class average, attendance 98.9 percent) and Computer Science (94.0 total, 22.9 above class average, attendance 94.2 percent). All subjects are marked as on_track, indicating consistent high achievement. The plan will build on this strength with enrichment activities and maintain his excellent attendance.",
+  "plan": [
+    {
+      "week": 1,
+      "focus_subject": "Maths",
+      "tasks": [
+        "Review key concepts in Algebraic expressions – 30 minutes",
+        "Explore Geometry fundamentals – 30 minutes",
+        "Solve mixed practice problems on fractions – 30 minutes"
+      ]
+    },
+    {
+      "week": 2,
+      "focus_subject": "Physics",
+      "tasks": [
+        "Guided practice on Newton's laws of motion – 30 minutes",
+        "Work through kinematics problem set – 30 minutes"
+      ]
+    },
+    {
+      "week": 3,
+      "focus_subject": "Computer Science",
+      "tasks": [
+        "Apply algorithm design to create a sorting program – 45 minutes",
+        "Tackle advanced data structure challenges – 45 minutes"
+      ]
+    },
+    {
+      "week": 4,
+      "focus_subject": "English",
+      "tasks": [
+        "Revise literary analysis techniques – 30 minutes",
+        "Full mock test covering reading comprehension and essay writing – 60 minutes"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "student_name": "Aarav Menon",
+  "has_valid_marks": true,
+  "overall_average": 89.0,
+  "average_attendance_pct": 95.3,
+  "subjects": [
+    {
+      "subject": "Maths",
+      "internal_marks": 34.0,
+      "external_marks": 52.0,
+      "total_marks": 86.0,
+      "class_average": 66.6,
+      "difference_from_class_average": 19.4,
+      "attendance_pct": 95.7,
+      "status": "on_track"
+    },
+    {
+      "subject": "Physics",
+      "internal_marks": 37.0,
+      "external_marks": 55.0,
+      "total_marks": 92.0,
+      "class_average": 64.2,
+      "difference_from_class_average": 27.8,
+      "attendance_pct": 92.3,
+      "status": "on_track"
+    },
+    {
+      "subject": "Chemistry",
+      "internal_marks": 35.0,
+      "external_marks": 54.0,
+      "total_marks": 89.0,
+      "class_average": 67.2,
+      "difference_from_class_average": 21.8,
+      "attendance_pct": 95.5,
+      "status": "on_track"
+    },
+    {
+      "subject": "English",
+      "internal_marks": 34.0,
+      "external_marks": 50.0,
+      "total_marks": 84.0,
+      "class_average": 69.9,
+      "difference_from_class_average": 14.1,
+      "attendance_pct": 98.9,
+      "status": "on_track"
+    },
+    {
+      "subject": "Computer Science",
+      "internal_marks": 38.0,
+      "external_marks": 56.0,
+      "total_marks": 94.0,
+      "class_average": 71.1,
+      "difference_from_class_average": 22.9,
+      "attendance_pct": 94.2,
+      "status": "on_track"
+    }
+  ],
+  "lowest_scoring_subject": "English",
+  "areas_to_strengthen": [],
+  "no_areas_to_strengthen": true,
+  "marks_not_available": [],
+  "grading_rules": {
+    "max_internal_marks": 40,
+    "max_external_marks": 60,
+    "max_total_marks": 100,
+    "pass_mark": 50,
+    "flag_gap_below_class_average": 10
+  }
+}

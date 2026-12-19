@@ -1,0 +1,61 @@
+{
+  "student_name": "Arjun Krishnan",
+  "has_valid_marks": true,
+  "overall_average": 67.0,
+  "average_attendance_pct": 86.4,
+  "subjects": [
+    {
+      "subject": "Maths",
+      "internal_marks": 28.0,
+      "external_marks": 39.0,
+      "total_marks": 67.0,
+      "class_average": 66.6,
+      "difference_from_class_average": 0.4,
+      "attendance_pct": 85.7,
+      "status": "on_track"
+    },
+    {
+      "subject": "Chemistry",
+      "internal_marks": 26.0,
+      "external_marks": 39.0,
+      "total_marks": 65.0,
+      "class_average": 67.2,
+      "difference_from_class_average": -2.2,
+      "attendance_pct": 89.9,
+      "status": "on_track"
+    },
+    {
+      "subject": "English",
+      "internal_marks": 30.0,
+      "external_marks": 39.0,
+      "total_marks": 69.0,
+      "class_average": 69.9,
+      "difference_from_class_average": -0.9,
+      "attendance_pct": 85.3,
+      "status": "on_track"
+    },
+    {
+      "subject": "Computer Science",
+      "internal_marks": 25.0,
+      "external_marks": 42.0,
+      "total_marks": 67.0,
+      "class_average": 71.1,
+      "difference_from_class_average": -4.1,
+      "attendance_pct": 84.6,
+      "status": "on_track"
+    }
+  ],
+  "lowest_scoring_subject": "Chemistry",
+  "areas_to_strengthen": [],
+  "no_areas_to_strengthen": true,
+  "marks_not_available": [
+    "Physics"
+  ],
+  "grading_rules": {
+    "max_internal_marks": 40,
+    "max_external_marks": 60,
+    "max_total_marks": 100,
+    "pass_mark": 50,
+    "flag_gap_below_class_average": 10
+  }
+}

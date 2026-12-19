@@ -1,0 +1,47 @@
+{
+  "student": "Sneha Pillai",
+  "prompt_version": "v2",
+  "model": "openai/gpt-oss-120b",
+  "attempt_statuses": [
+    "ok"
+  ],
+  "verified": true,
+  "negative_label_sentences": [],
+  "explanation": "Sneha Pillai has an overall average of 67.2 and an attendance rate of 87.5%. All subjects are marked as on_track. Maths total marks are 64.0 with a difference from class average of -2.6, while Chemistry is above the class average by 1.8. Attendance in each subject ranges from 85.3% to 91.0%, showing consistent participation.",
+  "plan": [
+    {
+      "week": 1,
+      "focus_subject": "Maths",
+      "tasks": [
+        "Algebraic expressions (40 minutes)",
+        "Basic geometry concepts (40 minutes)"
+      ]
+    },
+    {
+      "week": 2,
+      "focus_subject": "Physics",
+      "tasks": [
+        "Kinematics review (40 minutes)",
+        "Forces and Newton's laws (40 minutes)"
+      ]
+    },
+    {
+      "week": 3,
+      "focus_subject": "Chemistry",
+      "tasks": [
+        "Stoichiometry calculations (40 minutes)",
+        "Chemical bonding extensions (40 minutes)",
+        "Organic chemistry introductory project (60 minutes)"
+      ]
+    },
+    {
+      "week": 4,
+      "focus_subject": "Computer Science",
+      "tasks": [
+        "Data structures practice (40 minutes)",
+        "Simple project development (60 minutes)",
+        "Comprehensive mock test (60 minutes)"
+      ]
+    }
+  ]
+}

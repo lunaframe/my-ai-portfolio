@@ -1,0 +1,46 @@
+{
+  "student": "Divya Raman",
+  "prompt_version": "v2",
+  "model": "openai/gpt-oss-120b",
+  "attempt_statuses": [
+    "unverified_numbers",
+    "ok"
+  ],
+  "verified": true,
+  "negative_label_sentences": [],
+  "explanation": "Divya Raman has an overall average of 74.4 and overall attendance of 92.8 percent. In Maths the total of 69 is 2.4 points above the class average and attendance is 95.3 percent. Physics total is 76, which is 11.8 points above the class average, with attendance of 93.3 percent. English total is 82, 12.1 points above the class average, attendance 92.9 percent. Chemistry total is 66, 1.2 points below the class average, attendance 93.2 percent.",
+  "plan": [
+    {
+      "week": 1,
+      "focus_subject": "Maths",
+      "tasks": [
+        "Review linear equations – 28 minutes",
+        "Practice basic geometry concepts – 30 minutes"
+      ]
+    },
+    {
+      "week": 2,
+      "focus_subject": "Physics",
+      "tasks": [
+        "Solve guided problems on Newton's laws – 30 minutes",
+        "Work through kinematics worksheets – 33 minutes"
+      ]
+    },
+    {
+      "week": 3,
+      "focus_subject": "Chemistry",
+      "tasks": [
+        "Complete extension problems on chemical bonding – 26 minutes",
+        "Design a small experiment on reaction rates – 40 minutes"
+      ]
+    },
+    {
+      "week": 4,
+      "focus_subject": "English",
+      "tasks": [
+        "Revise essay structure and key literary devices – 33 minutes",
+        "Take a full mock English test covering reading and writing – 41 minutes"
+      ]
+    }
+  ]
+}

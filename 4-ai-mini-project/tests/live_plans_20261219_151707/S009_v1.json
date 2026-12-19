@@ -1,0 +1,53 @@
+{
+  "student": "Vikram Sethu",
+  "prompt_version": "v1",
+  "model": "openai/gpt-oss-120b",
+  "attempt_statuses": [
+    "ok"
+  ],
+  "verified": true,
+  "negative_label_sentences": [],
+  "explanation": "Vikram currently has an overall average of 54.4, which is above the pass mark of 50. His overall attendance is 59.4%, with English attendance at 58.8% and Computer Science attendance at 60.5%. English total marks are 37.0, the lowest among his subjects and 32.9 points below the class average. Computer Science total marks are 52.0, which are 19.1 points below its class average. The remaining subjects are on track, so light maintenance tasks will help keep their progress steady.",
+  "plan": [
+    {
+      "week": 1,
+      "focus_subject": "English",
+      "tasks": [
+        "Read and annotate a short story for 30 minutes",
+        "Complete targeted grammar exercises",
+        "Create flashcards for new vocabulary",
+        "Write a brief summary to practice writing skills"
+      ]
+    },
+    {
+      "week": 2,
+      "focus_subject": "Computer Science",
+      "tasks": [
+        "Review core programming concepts with example code",
+        "Solve three coding practice problems",
+        "Watch a tutorial on algorithm basics for 30 minutes",
+        "Refactor a previous assignment to improve efficiency"
+      ]
+    },
+    {
+      "week": 3,
+      "focus_subject": "Maths",
+      "tasks": [
+        "Work through a mixed problem set covering algebra and geometry",
+        "Take a timed quiz of ten questions",
+        "Review mistakes and write explanations for each error",
+        "Practice mental calculations for 15 minutes"
+      ]
+    },
+    {
+      "week": 4,
+      "focus_subject": "English",
+      "tasks": [
+        "Revise key grammar rules and vocabulary flashcards",
+        "Complete a full-length reading comprehension mock test",
+        "Write an essay under timed conditions",
+        "Review the mock test answers and note improvement areas"
+      ]
+    }
+  ]
+}

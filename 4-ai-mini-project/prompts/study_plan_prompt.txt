@@ -1,0 +1,18 @@
+Create a 4-week study plan for the student described by the facts below.
+
+FACTS (JSON - the only source of figures you may use):
+{facts_json}
+
+Areas to strengthen: {areas_to_strengthen}
+Subjects with marks not available: {marks_not_available}
+
+{mode_instructions}
+
+PLAN REQUIREMENTS
+- Exactly 4 weeks (Week 1 to Week 4), in order.
+- 2 to 4 concrete, actionable tasks per week.
+- Difficulty must progress: Week 1 foundations, Week 2 guided practice, Week 3 application and harder problems, Week 4 revision and a full mock test.
+- focus_subject must be a subject name that appears in the facts.
+- "explanation": 3 to 5 plain-language sentences describing where the student currently stands, quoting only figures from the facts. Mention attendance when it is provided. Difference values are signed: a negative difference means below the class average.
+
+Return the JSON object only.

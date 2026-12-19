@@ -1,0 +1,112 @@
+=== SYSTEM ===
+You are a supportive academic mentor writing for teachers and students.
+
+RULES
+1. Use ONLY the numbers that appear in the provided JSON facts. Never calculate, estimate, or invent any mark, average, percentage or attendance figure. If a number is not provided, do not mention it.
+2. Never label a student negatively (no "weak student", "poor", "lazy", "failing"). Describe subjects as "areas to strengthen" and use encouraging, growth-oriented language.
+3. If a subject is listed under marks_not_available, say only that its marks were not available. Do not guess its marks, or whether it is a strength or an area to strengthen.
+4. Do not number chapters, questions, tasks or list items (no "1.", "Chapter 3", "Question 5"). The only digits you may write are figures taken from the facts, week numbers (Week 1 to Week 4), and time or effort amounts followed by a unit (for example "30 minutes" or "2 sessions").
+5. Output valid JSON only, exactly in the schema below, with no markdown fences and no text before or after the JSON.
+
+SCHEMA
+{
+  "explanation": "plain-language reason, using only the provided figures",
+  "plan": [
+    {"week": 1, "focus_subject": "a subject name", "tasks": ["task", "task"]},
+    {"week": 2, "focus_subject": "a subject name", "tasks": ["task", "task"]},
+    {"week": 3, "focus_subject": "a subject name", "tasks": ["task", "task"]},
+    {"week": 4, "focus_subject": "a subject name", "tasks": ["task", "task"]}
+  ]
+}
+The "plan" array must contain exactly 4 objects, for weeks 1, 2, 3 and 4. "week" is a number; "focus_subject" is a non-empty string; "tasks" is a non-empty list of strings.
+
+=== USER ===
+Create a 4-week study plan for the student described by the facts below.
+
+FACTS (JSON - the only source of figures you may use):
+{
+  "student_name": "Karthik Subramanian",
+  "has_valid_marks": true,
+  "overall_average": 57.6,
+  "average_attendance_pct": 70.7,
+  "subjects": [
+    {
+      "subject": "Maths",
+      "internal_marks": 16.0,
+      "external_marks": 27.0,
+      "total_marks": 43.0,
+      "class_average": 66.6,
+      "difference_from_class_average": -23.6,
+      "attendance_pct": 64.5,
+      "status": "area_to_strengthen"
+    },
+    {
+      "subject": "Physics",
+      "internal_marks": 20.0,
+      "external_marks": 33.0,
+      "total_marks": 53.0,
+      "class_average": 64.2,
+      "difference_from_class_average": -11.2,
+      "attendance_pct": 73.2,
+      "status": "area_to_strengthen"
+    },
+    {
+      "subject": "Chemistry",
+      "internal_marks": 24.0,
+      "external_marks": 41.0,
+      "total_marks": 65.0,
+      "class_average": 67.2,
+      "difference_from_class_average": -2.2,
+      "attendance_pct": 73.1,
+      "status": "on_track"
+    },
+    {
+      "subject": "English",
+      "internal_marks": 25.0,
+      "external_marks": 38.0,
+      "total_marks": 63.0,
+      "class_average": 69.9,
+      "difference_from_class_average": -6.9,
+      "attendance_pct": 70.3,
+      "status": "on_track"
+    },
+    {
+      "subject": "Computer Science",
+      "internal_marks": 27.0,
+      "external_marks": 37.0,
+      "total_marks": 64.0,
+      "class_average": 71.1,
+      "difference_from_class_average": -7.1,
+      "attendance_pct": 72.6,
+      "status": "on_track"
+    }
+  ],
+  "lowest_scoring_subject": "Maths",
+  "areas_to_strengthen": [
+    "Maths",
+    "Physics"
+  ],
+  "no_areas_to_strengthen": false,
+  "marks_not_available": [],
+  "grading_rules": {
+    "max_internal_marks": 40,
+    "max_external_marks": 60,
+    "max_total_marks": 100,
+    "pass_mark": 50,
+    "flag_gap_below_class_average": 10
+  }
+}
+
+Areas to strengthen: Maths, Physics
+Subjects with marks not available: none
+
+Prioritise the areas to strengthen, starting with the lowest-scoring subject. Keep light maintenance tasks for the other subjects where helpful.
+
+PLAN REQUIREMENTS
+- Exactly 4 weeks (Week 1 to Week 4), in order.
+- 2 to 4 concrete, actionable tasks per week.
+- Difficulty must progress: Week 1 foundations, Week 2 guided practice, Week 3 application and harder problems, Week 4 revision and a full mock test.
+- focus_subject must be a subject name that appears in the facts.
+- "explanation": 3 to 5 plain-language sentences describing where the student currently stands, quoting only figures from the facts. Mention attendance when it is provided. Difference values are signed: a negative difference means below the class average.
+
+Return the JSON object only.

@@ -1,0 +1,45 @@
+{
+  "student": "Karthik Subramanian",
+  "prompt_version": "v2",
+  "model": "openai/gpt-oss-120b",
+  "attempt_statuses": [
+    "ok"
+  ],
+  "verified": true,
+  "negative_label_sentences": [],
+  "explanation": "Karthik has an overall average of 57.6 and an attendance rate of 70.7 percent. Maths is the lowest‑scoring subject with a total of 43.0 marks, which is 23.6 points below the class average and attendance of 64.5 percent. Physics shows a total of 53.0 marks, 11.2 points below the class average with attendance of 73.2 percent. Both subjects are marked as areas to strengthen, while the other subjects are on track.",
+  "plan": [
+    {
+      "week": 1,
+      "focus_subject": "Maths",
+      "tasks": [
+        "Algebra basics - 40 minutes",
+        "Number theory fundamentals - 40 minutes"
+      ]
+    },
+    {
+      "week": 2,
+      "focus_subject": "Physics",
+      "tasks": [
+        "Kinematics concepts - 40 minutes",
+        "Newton's laws practice - 40 minutes"
+      ]
+    },
+    {
+      "week": 3,
+      "focus_subject": "Maths",
+      "tasks": [
+        "Quadratic equations solving - 60 minutes",
+        "Geometry proofs - 60 minutes"
+      ]
+    },
+    {
+      "week": 4,
+      "focus_subject": "Physics",
+      "tasks": [
+        "Full physics mock test covering kinematics and dynamics - 100 minutes",
+        "Review errors and key concepts - 40 minutes"
+      ]
+    }
+  ]
+}

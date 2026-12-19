@@ -1,0 +1,49 @@
+{
+  "student": "Arjun Krishnan",
+  "prompt_version": "v1",
+  "model": "openai/gpt-oss-120b",
+  "attempt_statuses": [
+    "ok"
+  ],
+  "verified": true,
+  "negative_label_sentences": [],
+  "explanation": "Arjun's overall average is 67.0, slightly above the pass mark of 50. Attendance overall is 86.4%, with subject attendances ranging from 84.6% in Computer Science to 89.9% in Chemistry. All subjects are on track, with total marks of 67.0 in Maths, 65.0 in Chemistry, 69.0 in English, and 67.0 in Computer Science, and differences from class average of 0.4, -2.2, -0.9, and -4.1 respectively. Since there are no identified areas to strengthen, the plan emphasizes enrichment, consistent practice, and a comprehensive review.",
+  "plan": [
+    {
+      "week": 1,
+      "focus_subject": "Maths",
+      "tasks": [
+        "Review core algebraic concepts",
+        "Solve enrichment problems that extend beyond the syllabus",
+        "Create a concise summary sheet of key formulas"
+      ]
+    },
+    {
+      "week": 2,
+      "focus_subject": "Chemistry",
+      "tasks": [
+        "Explore advanced organic reactions through guided worksheets",
+        "Conduct a small experiment at home to illustrate a principle",
+        "Discuss findings with a peer or mentor"
+      ]
+    },
+    {
+      "week": 3,
+      "focus_subject": "Computer Science",
+      "tasks": [
+        "Develop a simple program that integrates multiple concepts",
+        "Tackle challenging algorithmic puzzles",
+        "Document the coding process and reflect on problem‑solving strategies"
+      ]
+    },
+    {
+      "week": 4,
+      "focus_subject": "English",
+      "tasks": [
+        "Revise literature themes and essay structures",
+        "Take a full mock English test under timed conditions",
+        "Review answers and identify any lingering uncertainties"
+      ]
+    }
+  ]
+}

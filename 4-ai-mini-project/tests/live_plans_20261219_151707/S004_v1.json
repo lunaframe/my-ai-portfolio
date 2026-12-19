@@ -1,0 +1,50 @@
+{
+  "student": "Meera Nair",
+  "prompt_version": "v1",
+  "model": "openai/gpt-oss-120b",
+  "attempt_statuses": [
+    "unverified_numbers",
+    "ok"
+  ],
+  "verified": true,
+  "negative_label_sentences": [],
+  "explanation": "Meera Nair currently holds an overall average of 75.2 and maintains a strong attendance record of 96. She is on track in all subjects, with total marks of 68 in Physics, 73 in Chemistry, 75 in Maths, and 80 in English and Computer Science. Her attendance percentages are 95.2 in Maths, 92.8 in Physics, 99.8 in Chemistry, 95.9 in English, and 96.1 in Computer Science. She exceeds the class average in every subject, with differences ranging from 3.8 to 10.1.",
+  "plan": [
+    {
+      "week": 1,
+      "focus_subject": "Maths",
+      "tasks": [
+        "Review core concepts and formulas from recent topics",
+        "Complete a set of enrichment extension problems",
+        "Explore a real‑world application of mathematical ideas"
+      ]
+    },
+    {
+      "week": 2,
+      "focus_subject": "Physics",
+      "tasks": [
+        "Work through a guided worksheet covering key principles",
+        "Discuss problem‑solving strategies with a peer or mentor",
+        "Conduct a short hands‑on experiment to reinforce concepts"
+      ]
+    },
+    {
+      "week": 3,
+      "focus_subject": "Chemistry",
+      "tasks": [
+        "Tackle advanced application problems beyond the standard curriculum",
+        "Create a concept map linking reactions and mechanisms",
+        "Run a virtual lab simulation to deepen understanding"
+      ]
+    },
+    {
+      "week": 4,
+      "focus_subject": "Computer Science",
+      "tasks": [
+        "Review notes and key ideas from all subjects",
+        "Take a full‑length mock test covering Maths, Physics, Chemistry, English and Computer Science",
+        "Analyze results and set goals for continued growth"
+      ]
+    }
+  ]
+}

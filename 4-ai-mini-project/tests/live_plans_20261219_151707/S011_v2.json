@@ -1,0 +1,49 @@
+{
+  "student": "Pranav Kumar",
+  "prompt_version": "v2",
+  "model": "openai/gpt-oss-120b",
+  "attempt_statuses": [
+    "ok"
+  ],
+  "verified": true,
+  "negative_label_sentences": [],
+  "explanation": "Pranav's overall average is 57.4 and his overall attendance is 66.1 percent. In Maths he scored 49 total marks, which is -17.6 points below the class average of 66.6, and his attendance there is 63.2 percent. Chemistry total is 56, -11.2 below the class average of 67.2, with attendance 66.2 percent, and Computer Science total is 57, -14.1 below the class average of 71.1, with attendance 66.6 percent. Physics and English are on track with totals 61 and 64, differences -3.2 and -5.9, and attendance 67.2 and 67.5 percent.",
+  "plan": [
+    {
+      "week": 1,
+      "focus_subject": "Maths",
+      "tasks": [
+        "Review place value and number systems – 30 minutes",
+        "Practice basic algebraic expressions – 25 minutes",
+        "Solve linear equations – 40 minutes"
+      ]
+    },
+    {
+      "week": 2,
+      "focus_subject": "Chemistry",
+      "tasks": [
+        "Study atomic structure fundamentals – 30 minutes",
+        "Explore chemical bonding types – 25 minutes",
+        "Work on stoichiometry calculations – 40 minutes"
+      ]
+    },
+    {
+      "week": 3,
+      "focus_subject": "Computer Science",
+      "tasks": [
+        "Learn algorithm design basics – 30 minutes",
+        "Write programming loops in Python – 25 minutes",
+        "Implement simple data structures like arrays – 40 minutes"
+      ]
+    },
+    {
+      "week": 4,
+      "focus_subject": "Physics",
+      "tasks": [
+        "Revise key physics mechanics concepts – 30 minutes",
+        "Complete mixed problem set for maths and chemistry – 40 minutes",
+        "Take a full mock test covering all subjects – 60 minutes"
+      ]
+    }
+  ]
+}

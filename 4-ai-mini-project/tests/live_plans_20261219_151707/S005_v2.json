@@ -1,0 +1,49 @@
+{
+  "student": "Rohan Iyer",
+  "prompt_version": "v2",
+  "model": "openai/gpt-oss-120b",
+  "attempt_statuses": [
+    "ok"
+  ],
+  "verified": true,
+  "negative_label_sentences": [],
+  "explanation": "Rohan Iyer’s overall average is 59.0 and his average attendance is 61.3 percent. His attendance in Physics and Maths is 58.4 percent, while Chemistry is 61.2 percent and English is 67.8 percent. Physics is the lowest‑scoring subject with a total of 37.0 marks and a difference of -27.2 from the class average, and Chemistry also needs strengthening with a difference of -21.2. Both subjects are marked as areas to strengthen, so the plan prioritises them while maintaining progress in other subjects.",
+  "plan": [
+    {
+      "week": 1,
+      "focus_subject": "Physics",
+      "tasks": [
+        "Review Newton's First Law (40 minutes)",
+        "Practice basic kinematics problems (60 minutes)",
+        "Read a short English passage and answer questions (40 minutes)"
+      ]
+    },
+    {
+      "week": 2,
+      "focus_subject": "Chemistry",
+      "tasks": [
+        "Study mole concept and stoichiometry (40 minutes)",
+        "Solve balanced equation exercises (60 minutes)",
+        "Review basic algebra concepts in Maths (40 minutes)"
+      ]
+    },
+    {
+      "week": 3,
+      "focus_subject": "Physics",
+      "tasks": [
+        "Apply Newton's laws to projectile motion (60 minutes)",
+        "Work on energy conservation problems (40 minutes)",
+        "Practice programming loops in Computer Science (40 minutes)"
+      ]
+    },
+    {
+      "week": 4,
+      "focus_subject": "Physics",
+      "tasks": [
+        "Comprehensive review of key Physics topics (60 minutes)",
+        "Full mock test covering Physics and Chemistry (100 minutes)",
+        "Review key concepts in Chemistry (40 minutes)"
+      ]
+    }
+  ]
+}
